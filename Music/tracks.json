@@ -1,0 +1,572 @@
+[
+ {
+  "id": "deep-house",
+  "name": "暖流",
+  "style": "Deep House",
+  "bpm": 120,
+  "key": "A",
+  "scale": "minor",
+  "rootHz": 110.0,
+  "bars": 16,
+  "frames": 1536000,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.4385,
+   7.4212,
+   4.8648,
+   1.4571,
+   0.8405,
+   1.0746,
+   0.9558,
+   4.8899
+  ]
+ },
+ {
+  "id": "dub-techno",
+  "name": "深水",
+  "style": "Dub Techno",
+  "bpm": 118,
+  "key": "D",
+  "scale": "minor",
+  "rootHz": 146.83,
+  "bars": 16,
+  "frames": 1562034,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.2655,
+   7.9813,
+   6.4072,
+   2.0901,
+   0.6351,
+   0.9971,
+   2.4648,
+   5.2269
+  ]
+ },
+ {
+  "id": "tech-house",
+  "name": "定焦",
+  "style": "Tech House",
+  "bpm": 124,
+  "key": "F",
+  "scale": "minor",
+  "rootHz": 174.61,
+  "bars": 16,
+  "frames": 1486452,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.8626,
+   6.7636,
+   4.3475,
+   2.7219,
+   2.2617,
+   0.6649,
+   1.3078,
+   6.6288
+  ]
+ },
+ {
+  "id": "peak-techno",
+  "name": "引擎",
+  "style": "Techno",
+  "bpm": 132,
+  "key": "E",
+  "scale": "phrygian",
+  "rootHz": 164.81,
+  "bars": 16,
+  "frames": 1396364,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.1127,
+   7.9502,
+   5.1731,
+   1.9084,
+   1.6856,
+   1.2001,
+   0.9708,
+   7.8875
+  ]
+ },
+ {
+  "id": "ambient-house",
+  "name": "晚潮",
+  "style": "Ambient House",
+  "bpm": 110,
+  "key": "G",
+  "scale": "major",
+  "rootHz": 98.0,
+  "bars": 16,
+  "frames": 1675636,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.1502,
+   7.9187,
+   6.4007,
+   1.5387,
+   0.6347,
+   0.4809,
+   0.9323,
+   4.5207
+  ]
+ },
+ {
+  "id": "melodic-techno",
+  "name": "星尘",
+  "style": "Melodic Techno",
+  "bpm": 122,
+  "key": "C",
+  "scale": "minor",
+  "rootHz": 130.81,
+  "bars": 16,
+  "frames": 1510820,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.2895,
+   6.1167,
+   5.5716,
+   1.7808,
+   1.3299,
+   1.218,
+   0.7407,
+   8.0
+  ]
+ },
+ {
+  "id": "progressive-house",
+  "name": "远山",
+  "style": "Progressive House",
+  "bpm": 124,
+  "key": "B",
+  "scale": "minor",
+  "rootHz": 123.47,
+  "bars": 16,
+  "frames": 1486452,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.0235,
+   7.2894,
+   5.2421,
+   2.5441,
+   1.1685,
+   0.7335,
+   0.931,
+   7.8225
+  ]
+ },
+ {
+  "id": "minimal-techno",
+  "name": "脉冲",
+  "style": "Minimal Techno",
+  "bpm": 126,
+  "key": "G",
+  "scale": "minor",
+  "rootHz": 98.0,
+  "bars": 16,
+  "frames": 1462857,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.9001,
+   8.0,
+   5.1801,
+   1.7976,
+   0.636,
+   1.1178,
+   1.7204,
+   7.0781
+  ]
+ },
+ {
+  "id": "lofi-house",
+  "name": "旧磁带",
+  "style": "Lo-fi House",
+  "bpm": 112,
+  "key": "Eb",
+  "scale": "major",
+  "rootHz": 155.56,
+  "bars": 16,
+  "frames": 1645714,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   1.9231,
+   7.9125,
+   4.8007,
+   1.6071,
+   1.1751,
+   0.5602,
+   0.8393,
+   5.3292
+  ]
+ },
+ {
+  "id": "ambient",
+  "name": "眠",
+  "style": "Ambient",
+  "bpm": 60,
+  "key": "D",
+  "scale": "major",
+  "rootHz": 146.83,
+  "bars": 8,
+  "frames": 1536000,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   3.2484,
+   6.7732,
+   8.0,
+   1.5102,
+   0.4815,
+   0.4101,
+   2.1176,
+   5.297
+  ]
+ },
+ {
+  "id": "ambient-techno",
+  "name": "雾港",
+  "style": "Ambient Techno",
+  "bpm": 108,
+  "key": "A",
+  "scale": "minor",
+  "rootHz": 110.0,
+  "bars": 16,
+  "frames": 1706667,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   1.6764,
+   5.8803,
+   5.2351,
+   2.1409,
+   0.7356,
+   0.8803,
+   3.4316,
+   3.7315
+  ]
+ },
+ {
+  "id": "dub-chamber",
+  "name": "回声室",
+  "style": "Dub Techno",
+  "bpm": 116,
+  "key": "G",
+  "scale": "minor",
+  "rootHz": 98.0,
+  "bars": 16,
+  "frames": 1588966,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.2847,
+   8.0,
+   6.955,
+   2.1166,
+   0.6778,
+   0.9239,
+   0.374,
+   4.5517
+  ]
+ },
+ {
+  "id": "deep-techno",
+  "name": "地下河",
+  "style": "Deep Techno",
+  "bpm": 122,
+  "key": "E",
+  "scale": "minor",
+  "rootHz": 164.81,
+  "bars": 16,
+  "frames": 1510820,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.947,
+   8.0,
+   5.8173,
+   2.0221,
+   1.0242,
+   0.8302,
+   1.7184,
+   6.7293
+  ]
+ },
+ {
+  "id": "hypnotic-techno",
+  "name": "回路",
+  "style": "Hypnotic Techno",
+  "bpm": 128,
+  "key": "C",
+  "scale": "minor",
+  "rootHz": 130.81,
+  "bars": 16,
+  "frames": 1440000,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.1447,
+   8.0,
+   5.3668,
+   1.9332,
+   2.4531,
+   1.0688,
+   1.388,
+   8.0
+  ]
+ },
+ {
+  "id": "detroit-techno",
+  "name": "末班电车",
+  "style": "Detroit Techno",
+  "bpm": 126,
+  "key": "D",
+  "scale": "minor",
+  "rootHz": 146.83,
+  "bars": 16,
+  "frames": 1462857,
+  "sampleRate": 48000,
+  "stems": [
+   "kick",
+   "hats",
+   "clap",
+   "bass",
+   "chords",
+   "pad",
+   "lead",
+   "tex"
+  ],
+  "sections": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "gains": [
+   2.2526,
+   6.013,
+   5.5035,
+   1.8612,
+   1.0199,
+   1.1301,
+   2.0173,
+   8.0
+  ]
+ }
+]
