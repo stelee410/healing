@@ -13,7 +13,7 @@ See the [latest release](../../releases/latest):
 - `SoundLightHealing-*.dmg` — the app (Apple Silicon, macOS 14 or later)
 - `*.healing` — healing files: a sequence of frequency stages, each with its own playlist. Load one from the app's "会话包 / Healing file" menu.
 
-The app is not notarized by Apple. The first time, right-click the app and choose Open, or run:
+The app is signed with a Developer ID but not yet notarized by Apple. If macOS refuses to open it the first time, right-click the app and choose Open, or run:
 
 ```
 xattr -dr com.apple.quarantine "/Applications/声光疗愈.app"
@@ -36,3 +36,7 @@ The built-in music under `Music/` is pre-rendered by `Music/make_music.py` (also
 ## What is and is not evidence-based
 
 Each program's note in the app says where its parameters come from: published research, an existing product, or the author's own choice. The in-app "研究依据与安全 / Research basis and safety" page lists the studies and their limits. The music, the stage order of the healing files and the timbres were written without listening tests.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
